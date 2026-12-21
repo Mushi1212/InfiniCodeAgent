@@ -1,0 +1,23 @@
+{
+  "name": "infinicode-agent",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous repository-level Coding Agent for 2026 Autumn AI Competition (Agent Track Problem 1) built on InfiniLM + pi-coding-agent.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "node dist/src/runner.js"
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "^0.80.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

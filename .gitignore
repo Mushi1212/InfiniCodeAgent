@@ -1,0 +1,8 @@
+node_modules/
+dist/
+output/
+.pi_runtime/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
